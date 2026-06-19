@@ -1,0 +1,10 @@
+{
+  "latest_version": "1.9.0",
+  "download_url": "https://github.com/snrdmedia-cmd/Fuel-Data-Lite-Updates/releases/download/v1.9.0/Fuel_Data_Lite_Setup.exe",
+  "sha256": "",
+  "notes": [
+    "Uygulama içi güncelleme sistemi eklendi.",
+    "EPDK fiyat gösterimi KDV hariç olacak şekilde düzenlendi.",
+    "Fiyat farkı hesaplama altyapısı geliştirildi."
+  ]
+}
